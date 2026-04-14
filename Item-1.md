@@ -25,3 +25,4 @@ The key guiding questions for our startup are:
 How can we design a smart security system that is both effective and respectful of user privacy?
 How can we keep SusDetector affordable while still delivering high-quality and reliable protection?
 How can we build trust with customers and ensure they feel safe using our technology?
+[text](url)
