@@ -1,24 +1,36 @@
 2. Cultural Policy
-
 2.A Core Values
-Our company will be known for:
-Our company will be known for being honest, trustworthy, and focused on protecting people’s privacy. We want to make sure our security system actually helps people feel safe without taking advantage of their personal data. We also care a lot about making our product affordable and easy to use, so more people can have access to good home security. Another important value is being responsible with technology, especially AI, and making sure it works fairly for everyone.
-We want customers and employees to think of us as:
-We want customers to see us as a reliable company that they can trust with their safety and personal information. We want them to feel comfortable using our product and confident that it works well. For employees, we want our company to feel supportive and open, where people can share ideas and work together. Overall, we want to be seen as a company that uses technology in a smart and ethical way.
-
+What Our Company Will Be Known For
+SusDetector is built on a foundation of honesty, trust, and a strong commitment to protecting user privacy. Our goal is to create a security system that genuinely improves safety without exploiting personal data.
+We prioritize affordability and ease of use, ensuring that high-quality home security is accessible to a wide range of users—not just those with technical expertise or high budgets.
+We are also committed to the responsible use of technology, especially AI. This means designing systems that are fair, reliable, and respectful of all users, regardless of their background or environment.
+How We Want to Be Perceived
+By Customers:
+We want customers to see SusDetector as a reliable and trustworthy partner in protecting their homes and personal information. They should feel confident that our system works effectively and that their data is handled with care and transparency.
+By Employees:
+We aim to foster a supportive, collaborative, and open work environment where team members feel comfortable sharing ideas and contributing to innovation.
+Overall, we strive to be recognized as a company that uses technology in a smart, ethical, and human-centered way.
 2.B Motivation
-What we love:
-We love the idea of building something that actually helps people in real life. Making homes safer and giving people peace of mind is something we think is really important. We also enjoy working with new technology and finding simple solutions to problems. As a team, we like collaborating and coming up with ideas together.
-
-What we fear:
-We fear losing people’s trust, especially if there are problems with privacy or if the system doesn’t work correctly. We also worry about AI being unfair or making mistakes, like false alerts. Another concern is making the product too expensive or complicated, which would go against our goal of making it accessible. These fears push us to do better and be more careful with our decisions.
-
+What We Love
+We are driven by the opportunity to build technology that has a real, positive impact on people’s lives. Making homes safer and providing peace of mind is at the core of what motivates us.
+We also enjoy:
+Exploring new technologies
+Solving real-world problems with simple solutions
+Collaborating as a team to create meaningful products
+What We Fear
+We recognize several risks that guide our decision-making:
+Loss of Trust:
+Failing to protect user privacy or delivering unreliable performance could damage the trust we work hard to build.
+Unfair or Inaccurate AI:
+Bias or errors (such as false alerts) could negatively impact users and reduce system credibility.
+Loss of Accessibility:
+Making the product too expensive or complex would contradict our mission of broad accessibility.
+These concerns push us to continuously improve, act responsibly, and prioritize user needs in every decision.
 2.C Summary
-Trust,
-Privacy,
-Innovation,
-Accessibility,
-Responsibility,
+Our culture is defined by the following core principles:
+Trust
+Privacy
+Innovation
+Accessibility
+Responsibility
 Simplicity
-
-
