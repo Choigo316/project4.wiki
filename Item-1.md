@@ -27,7 +27,7 @@ How can we keep SusDetector affordable while still delivering high-quality and r
 How can we build trust with customers and ensure they feel safe using our technology?
 1.C Strategy with Ethical Impacts AND Ethical Safeguards
 
-1.C.1.1 OKR 1 Objective and Key Result
+**1.C.1.1 OKR 1 Objective and Key Result**
 The objective of this OKR is to develop a highly accurate AI-powered threat detection system that minimizes both false positives and false negatives. In a security context, this balance is essential because excessive false alarms can reduce user trust and create alert fatigue, while missed threats can expose users to harm. The system must therefore identify dangerous activity reliably while avoiding unnecessary warnings that weaken its credibility. This objective is both a technical and an ethical requirement because the system’s performance directly affects user safety and trust.
 The key results for this objective are to achieve high detection accuracy across a diverse demographic, reduce false alarms, and maintain a strong user satisfaction rating regarding alert reliability. Detection quality should be measured across different user groups and operating conditions so the model does not perform well for only one narrow population. Reducing false alarms is important because repeated incorrect alerts can cause users to ignore the system over time. User satisfaction is also a meaningful result because a threat detection tool is only effective if users trust its alerts in practice.
 1.C.1.2 OKR 1 Metric(s) with Experiment(s)
