@@ -71,32 +71,14 @@ This policy acknowledges that ethical responsibility extends beyond paying custo
 ## 3.B Ethics Board
 
 ### Dr. Joy Buolamwini
-Dr. Joy Buolamwini is a computer scientist and founder of the Algorithmic Justice League.  
-
-She is widely recognized for her research on bias in facial recognition systems and her advocacy for fairness in artificial intelligence.  
-
-Her expertise would help ensure that SusDetector’s detection algorithms are tested for bias and do not unfairly target specific groups.  
-
-She was selected because she brings both technical knowledge and a strong ethical focus on preventing harm caused by biased AI systems.  
+Dr. Joy Buolamwini is a computer scientist and founder of the Algorithmic Justice League. She is widely recognized for her research on bias in facial recognition systems and her advocacy for fairness in artificial intelligence. Her expertise would help ensure that SusDetector’s detection algorithms are tested for bias and do not unfairly target specific groups. She was selected because she brings both technical knowledge and a strong ethical focus on preventing harm caused by biased AI systems.  
 
 ---
 
 ### Bruce Schneier
-Bruce Schneier is a leading cybersecurity expert and lecturer at Harvard University.  
-
-He has extensive experience in security systems, encryption, and privacy, and has written widely about the balance between security and civil liberties.  
-
-His expertise would support the development of secure infrastructure and help anticipate potential threats to the system.  
-
-He was selected because of his deep knowledge of cybersecurity ethics and his long-standing work in protecting user privacy.  
+Bruce Schneier is a leading cybersecurity expert and lecturer at Harvard University. He has extensive experience in security systems, encryption, and privacy, and has written widely about the balance between security and civil liberties. His expertise would support the development of secure infrastructure and help anticipate potential threats to the system. He was selected because of his deep knowledge of cybersecurity ethics and his long-standing work in protecting user privacy.  
 
 ---
 
 ### Meredith Whittaker
-Meredith Whittaker is the President of the Signal Foundation and a prominent advocate for ethical technology and data privacy.  
-
-She has significant experience promoting user rights, ethical AI practices, and responsible data use.  
-
-Her perspective would be valuable in shaping policies around transparency, consent, and user control.  
-
-She was selected because she combines strong leadership with technical understanding of privacy-focused systems.
+Meredith Whittaker is the President of the Signal Foundation and a prominent advocate for ethical technology and data privacy. She has significant experience promoting user rights, ethical AI practices, and responsible data use. Her perspective would be valuable in shaping policies around transparency, consent, and user control. She was selected because she combines strong leadership with technical understanding of privacy-focused systems.
