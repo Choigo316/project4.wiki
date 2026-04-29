@@ -32,7 +32,7 @@ Finally, we aim to expand SusDetector into a recognized and trusted brand in hom
 
 ### 1.B.2 Idea Origination
 
-This idea originated from observing how many homes and schools lack affordable security options. Through personal experiences, we realized that many people rely only on basic locks or outdated alarm systems.
+This idea originated from observing how many homes lack affordable security options. Through personal experiences, we realized that many people rely only on basic locks or outdated alarm systems.
 
 We also noticed that some smart security products are too expensive or difficult to set up, which discourages people from using them. This inspired us to design SusDetector, a simple, smart, and budget-friendly system that alerts users to suspicious activity and helps them feel safer in their homes.
 
