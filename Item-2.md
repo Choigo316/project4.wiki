@@ -14,11 +14,11 @@ What we fear:
 We fear losing people’s trust, especially if there are problems with privacy or if the system doesn’t work correctly. We also worry about AI being unfair or making mistakes, like false alerts. Another concern is making the product too expensive or complicated, which would go against our goal of making it accessible. These fears push us to do better and be more careful with our decisions.
 
 2.C Summary
-Trust
-Privacy
-Innovation
-Accessibility
-Responsibility
+Trust,
+Privacy,
+Innovation,
+Accessibility,
+Responsibility,
 Simplicity
 
 
