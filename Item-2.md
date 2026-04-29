@@ -28,24 +28,12 @@ Overall, we want to be recognized as a company that uses technology in a smart, 
 ## 2.B Motivation
 
 ### What We Love
-We are motivated by the opportunity to build technology that has a real impact on people’s lives.  
-
-Making homes safer and giving users peace of mind is something we value deeply. We enjoy solving real-world problems and turning complex challenges into simple, effective solutions.  
-
-We also enjoy working with new technologies and exploring creative ideas as a team. Collaboration and innovation are key parts of our culture, and we take pride in building something meaningful together.  
+We are motivated by the opportunity to build technology that has a real impact on people’s lives. Making homes safer and giving users peace of mind is something we value deeply. We enjoy solving real-world problems and turning complex challenges into simple, effective solutions. We also enjoy working with new technologies and exploring creative ideas as a team. Collaboration and innovation are key parts of our culture, and we take pride in building something meaningful together.  
 
 ---
 
 ### What We Fear
-We recognize several risks that guide our decisions and push us to improve.  
-
-One of our biggest concerns is losing user trust, especially if there are issues related to privacy or system performance. If users do not feel safe or confident using our product, then we are not fulfilling our mission.  
-
-We are also concerned about AI bias and errors, such as false alerts or inaccurate detections. These issues could negatively affect users and reduce confidence in the system.  
-
-Another concern is making the product too expensive or too complicated, which would go against our goal of accessibility.  
-
-These fears motivate us to act responsibly, continuously improve our system, and prioritize the needs of our users.  
+We recognize several risks that guide our decisions and push us to improve. One of our biggest concerns is losing user trust, especially if there are issues related to privacy or system performance. If users do not feel safe or confident using our product, then we are not fulfilling our mission. We are also concerned about AI bias and errors, such as false alerts or inaccurate detections. These issues could negatively affect users and reduce confidence in the system. Another concern is making the product too expensive or too complicated, which would go against our goal of accessibility. These fears motivate us to act responsibly, continuously improve our system, and prioritize the needs of our users.  
 
 ---
 
