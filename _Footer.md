@@ -4,9 +4,9 @@ Team Members: Noah V, Caleb C, Tien V, and Tanuj K
 
 ## Project 4 Submission Links
 
-- [PDF Report](PASTE PDF LINK HERE)
-- [MP4 Presentation](PASTE MP4 LINK HERE)
-- [YouTube Presentation](PASTE YOUTUBE LINK HERE)
+- [PDF Report](https://docs.google.com/document/d/1OXxIIlEcmbzI02SYPJZPb7xJgVUuAgBB/edit?usp=sharing&ouid=114266573666171347567&rtpof=true&sd=true)
+- [MP4 Presentation](https://drive.google.com/file/d/1WXJcIZtRCIxUPZ1lNggFPLN-y_ZqrxQP/view?usp=sharing)
+- [YouTube Presentation](https://youtu.be/U3rLaxrcPog)
 
 ## Wiki Sections
 
