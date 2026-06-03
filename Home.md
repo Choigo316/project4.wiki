@@ -1,1 +1,1 @@
-Welcome to the project4 wiki!
+Welcome to the SusDetector Wiki!
